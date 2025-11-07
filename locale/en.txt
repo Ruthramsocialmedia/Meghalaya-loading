@@ -3,219 +3,40 @@
 ## Action
 
 ### URL
-WebFrame_30352E26_5949_3E66_41CF_0B6A728586AF.url = https://ai-trip-planner-barika.vercel.app/
-WebFrame_31B64EF0_3E14_0EA3_41B1_F0C5191663CF.url = https://district-me.netlify.app/
-LinkBehaviour_11489CF6_5749_23E7_41D1_5DDF320E36EE.source = https://maps.app.goo.gl/HEitMFcKcbzoC8239
-LinkBehaviour_114992CF_574E_E626_41B0_F1247235FB41.source = https://maps.app.goo.gl/HEitMFcKcbzoC8239
-LinkBehaviour_112768E3_574E_E21E_41B7_0EF2ABA22407.source = https://maps.app.goo.gl/HEitMFcKcbzoC8239
-LinkBehaviour_115F358C_574E_E22B_41C7_DE66B1FF0516.source = https://maps.app.goo.gl/HEitMFcKcbzoC8239
-LinkBehaviour_1DB46914_5749_223A_41A0_5BFB609E6BAF.source = https://maps.app.goo.gl/HEitMFcKcbzoC8239
-LinkBehaviour_17D24373_57D9_66FE_41A4_70D32124C10B.source = https://maps.app.goo.gl/HEitMFcKcbzoC8239
-WebFrame_5AA45C58_483D_8A17_41C7_9D68E9B766FD.url = https://meghalaya-state-profile.netlify.app/
-WebFrame_3037A87E_5949_22E6_41C5_D2D26A70D6E4.url = https://vrgallery.netlify.app/
-WebFrame_3035DB5A_5949_262E_41B1_E82C5D5FF0A6.url = https://weather-searchv1.netlify.app/
-LinkBehaviour_115CB58E_574E_E227_41CC_6AF7364AD5EC.source = https://www.basilandcheese.com/?gad_source=1&gad_campaignid=22984358040&gbraid=0AAAABBVH_tqgrVVTod63cYBhyDrE00ST5&gclid=Cj0KCQjwoP_FBhDFARIsANPG24N2hLCryn_y6BH_UFyzGYGQ9l02LTguzBLpxrGetFI98jjKZZqgsvYaAku-EALw_wcB
-LinkBehaviour_17D2C373_57D9_66FE_41B4_AA75AF0EAC96.source = https://www.basilandcheese.com/?gad_source=1&gad_campaignid=22984358040&gbraid=0AAAABBVH_tqgrVVTod63cYBhyDrE00ST5&gclid=Cj0KCQjwoP_FBhDFARIsANPG24N2hLCryn_y6BH_UFyzGYGQ9l02LTguzBLpxrGetFI98jjKZZqgsvYaAku-EALw_wcB
-LinkBehaviour_11484CF8_5749_23EB_4176_F85ADC56B775.source = https://www.basilandcheese.com/?gad_source=1&gad_campaignid=22984358040&gbraid=0AAAABBVH_tqgrVVTod63cYBhyDrE00ST5&gclid=Cj0KCQjwoP_FBhDFARIsANPG24N2hLCryn_y6BH_UFyzGYGQ9l02LTguzBLpxrGetFI98jjKZZqgsvYaAku-EALw_wcB
-LinkBehaviour_114CE2D1_574E_E63A_419C_3DC090A98A3F.source = https://www.basilandcheese.com/?gad_source=1&gad_campaignid=22984358040&gbraid=0AAAABBVH_tqgrVVTod63cYBhyDrE00ST5&gclid=Cj0KCQjwoP_FBhDFARIsANPG24N2hLCryn_y6BH_UFyzGYGQ9l02LTguzBLpxrGetFI98jjKZZqgsvYaAku-EALw_wcB
-LinkBehaviour_1DB5E916_5749_2226_41D1_1E54C1AC39C2.source = https://www.basilandcheese.com/?gad_source=1&gad_campaignid=22984358040&gbraid=0AAAABBVH_tqgrVVTod63cYBhyDrE00ST5&gclid=Cj0KCQjwoP_FBhDFARIsANPG24N2hLCryn_y6BH_UFyzGYGQ9l02LTguzBLpxrGetFI98jjKZZqgsvYaAku-EALw_wcB
-LinkBehaviour_112738E5_574E_E21A_41C2_AABD70F1871E.source = https://www.basilandcheese.com/?gad_source=1&gad_campaignid=22984358040&gbraid=0AAAABBVH_tqgrVVTod63cYBhyDrE00ST5&gclid=Cj0KCQjwoP_FBhDFARIsANPG24N2hLCryn_y6BH_UFyzGYGQ9l02LTguzBLpxrGetFI98jjKZZqgsvYaAku-EALw_wcB
-LinkBehaviour_14BB6CA0_57C9_221B_41B7_CB97496C186E.source = https://www.google.com/maps?ll=25.548786,91.460289&z=13&t=m&hl=en&gl=IN&mapclient=embed&q=Mawphanlur+Meghalaya+793119
-LinkBehaviour_0F6595EC_58CA_EDEB_41CB_F7DE7AFCDD26.source = https://www.google.com/maps?ll=25.548786,91.460289&z=13&t=m&hl=en&gl=IN&mapclient=embed&q=Mawphanlur+Meghalaya+793119
-LinkBehaviour_0E6ABF55_58C9_3E25_4187_B575517A82FA.source = https://www.google.com/maps?ll=25.548786,91.460289&z=13&t=m&hl=en&gl=IN&mapclient=embed&q=Mawphanlur+Meghalaya+793119
-LinkBehaviour_0C32BAE0_58DB_261B_4168_B8AEB383D948.source = https://www.google.com/maps?ll=25.548786,91.460289&z=13&t=m&hl=en&gl=IN&mapclient=embed&q=Mawphanlur+Meghalaya+793119
-LinkBehaviour_01D80F27_58C9_3E66_41D5_C2C7C7578E41.source = https://www.google.com/maps?ll=25.548786,91.460289&z=13&t=m&hl=en&gl=IN&mapclient=embed&q=Mawphanlur+Meghalaya+793119
-LinkBehaviour_09CCC518_58DF_622A_41B6_871F8E450A7A.source = https://www.google.com/maps?ll=25.548786,91.460289&z=13&t=m&hl=en&gl=IN&mapclient=embed&q=Mawphanlur+Meghalaya+793119
-LinkBehaviour_08055B90_58D9_263A_41CB_0A1FBD4FE992.source = https://www.meghalayatourism.in/explore/destinations/by-region/khasi-hills/mawphanlur/
-LinkBehaviour_00437482_58CB_621E_41D4_1D98E97B196D.source = https://www.meghalayatourism.in/explore/destinations/by-region/khasi-hills/mawphanlur/
-LinkBehaviour_0A6C04BC_58C6_E26A_41CE_430F57D5A2AD.source = https://www.meghalayatourism.in/explore/destinations/by-region/khasi-hills/mawphanlur/
-LinkBehaviour_17D20373_57D9_66FE_41B7_8562AEE6D6CF.source = https://www.meghalayatourism.in/explore/destinations/by-region/khasi-hills/mawphanlur/
-LinkBehaviour_17417224_58DB_661A_41D2_6D2FF6D93D51.source = https://www.meghalayatourism.in/explore/destinations/by-region/khasi-hills/mawphanlur/
-LinkBehaviour_04E616DC_58C9_2E2A_41B5_C560A31D568B.source = https://www.meghalayatourism.in/explore/destinations/by-region/khasi-hills/mawphanlur/
-LinkBehaviour_113AE8E4_574E_E21A_41CB_1A76D4ACB9BD.source = https://www.opentable.com/
-LinkBehaviour_17D28373_57D9_66FE_41C7_4442BC90C0EC.source = https://www.opentable.com/
-LinkBehaviour_1159258D_574E_E225_41A8_FB8F23B6007E.source = https://www.opentable.com/
-LinkBehaviour_114962D0_574E_E63A_41D5_AD1977A7AD64.source = https://www.opentable.com/
-LinkBehaviour_1DB61915_5749_223A_41C4_AED23B531421.source = https://www.opentable.com/
-LinkBehaviour_114E1CF7_5749_23E5_4193_10ADC22DDFAB.source = https://www.opentable.com/
-WebFrame_302D15AC_5949_226A_41B7_88F7FDBF976C.url = //www.youtube.com/embed/_e8BFrAPedM?si=JPr_ITZfs_UWpNMT
-WebFrame_2956C323_5949_261E_41D4_F122EB398660.url = //www.youtube.com/embed/_e8BFrAPedM?si=JPr_ITZfs_UWpNMT
-WebFrame_12EB8172_57DB_62FE_419A_025497DE5747.url = //www.youtube.com/embed/_e8BFrAPedM?si=JPr_ITZfs_UWpNMT
-LinkBehaviour_114832CD_574E_E62A_41C8_0AE89910A288.source = tel:+911234567890
-LinkBehaviour_114A4CF4_5749_23FB_41D2_727B67FBD729.source = tel:+911234567890
-LinkBehaviour_1159F58A_574E_E22F_41CC_FC9453B7F4D1.source = tel:+911234567890
-LinkBehaviour_112628E1_574E_E21A_41C5_6D0D53B21524.source = tel:+911234567890
-LinkBehaviour_1DB6D912_5749_223E_41BB_781F48458813.source = tel:+911234567890
-LinkBehaviour_17D22373_57D9_66FE_41D4_B7B8FCCA4DC6.source = tel:+911234567890
-LinkBehaviour_113AA8E6_574E_E3E6_41CC_16BAF0EED21E.source = tel:+919442700366
-LinkBehaviour_114ED2D4_574E_E63A_41AE_2DF37B4DFEEA.source = tel:+919442700366
-LinkBehaviour_114FC2D6_574E_E626_41D4_B3C530756D7E.source = tel:+919442700366
-LinkBehaviour_113A68E8_574E_E3EA_41CE_5FD1E8924817.source = tel:+919442700366
-LinkBehaviour_114912D2_574E_E63E_4174_9689A7B8A2B5.source = tel:+919442700366
-LinkBehaviour_114E2CF9_5749_23ED_41B9_B9EBF98B3494.source = tel:+919442700366
-LinkBehaviour_17D21373_57D9_66FE_41D1_44DD7413A810.source = tel:+919442700366
-LinkBehaviour_114FECFB_5749_23ED_41C6_27C84CAD7ACB.source = tel:+919442700366
-LinkBehaviour_11491CFE_5749_23E7_41C9_6A246B07F144.source = tel:+919442700366
-LinkBehaviour_17D23373_57D9_66FE_41D2_57FD21B5C9E4.source = tel:+919442700366
-LinkBehaviour_1125F8EA_574E_E3EE_41C8_8AF3C3B08CBD.source = tel:+919442700366
-LinkBehaviour_115F9594_574E_E23B_419B_5B7A8D326B30.source = tel:+919442700366
-LinkBehaviour_115E9591_574E_E23D_41B2_03C069D699F9.source = tel:+919442700366
-LinkBehaviour_17D28373_57D9_66FE_41C3_72F67752568D.source = tel:+919442700366
-LinkBehaviour_1DB7C917_5749_2226_41BB_D0C12963C4F0.source = tel:+919442700366
-LinkBehaviour_115ED58F_574E_E225_41C4_31241CAF9EF3.source = tel:+919442700366
-LinkBehaviour_1DB7A919_5749_222A_41D1_BA73EDFF56CA.source = tel:+919442700366
-LinkBehaviour_1DB4A91B_5749_222E_41C9_F00315DEC749.source = tel:+919442700366
+LinkBehaviour_4AEE2C43_5C86_22CC_41B0_AC7296A93619.source = https://meghalaya-vr-tour.netlify.app/
+LinkBehaviour_7EA9859F_5CBA_6275_41D4_08A8BCFB1AF9.source = https://meghalaya-vr-tour.netlify.app/
 
 ## Media
 
+### Audio
+audiores_49F8A68F_5C8A_EE55_41C0_8DA75B40DED1.mp3Url = media/audio_49DBB530_5C8A_624B_41AE_5BA0BE2986FB_en.mp3
+
+### Audio Subtitles
+
 ### Title
-panorama_4F4A23ED_5759_25EA_41D0_C41FD1E8BA0A.label = Garo Hills
-panorama_4F4A9A9E_5759_6627_41BB_C59DED499CFC.label = Jaintia Hills
-panorama_4FABF224_5759_661B_41B5_7207099C3EFD.label = Khasi Hills
-panorama_1F9BD8CA_5747_E22E_41D5_160B294D8A77.label = Kyllang Rock
-panorama_1FABE495_5747_E23A_41C8_595A98D465AA.label = Laitlum
-panorama_1F93A67F_5747_EEE6_4187_9DDADB0BC630.label = Mawphanlur
-panorama_69A5BFAA_57D9_3E6E_41C5_4E5BF65C4B16.label = Mawphlang
-panorama_194663C1_1481_BBD5_4192_3E7DB5DEB67B.label = Meghalaya
-panorama_1F805AF6_5747_E7E6_41AB_AFA2D563A6CD.label = Nongriat
-panorama_1FA472AA_5747_E66F_41D5_2862ADF70869.label = Sohra
+video_4A2C768D_5C8A_2E55_41AD_B3D695DBD15D.label = Meghalaya Aeial View
+
+### Video
+videolevel_77FFC8A1_5C9A_624C_41C1_943346489A37.url = media/video_4A2C768D_5C8A_2E55_41AD_B3D695DBD15D_en.mp4
+videolevel_77FFC8A1_5C9A_624C_41C1_943346489A37.posterURL = media/video_4A2C768D_5C8A_2E55_41AD_B3D695DBD15D_poster_en.jpg
+
+### Video Subtitles
 
 ## Skin
 
 ### Button
-Button_001DE2E4_58C9_261A_41CD_FFC670EBBF35.label = 360 Video
-Button_0E40BEF8_58C9_DFEA_41CB_C695AF2C2DE6.label = 360 Video
-Button_0E927778_58C9_2EEA_4154_C895D992219C.label = 360 Video
-Button_17D2A373_57D9_66FE_41C3_6D8802AD15F9.label = 360 Video
-Button_0A49571C_58DE_EE2A_41D1_E6B9B65411A4.label = 360 Video
-Button_0D32D169_58D9_62ED_41C2_4DEF088AB5B3.label = 360 Video
-Button_1DB05915_5749_223A_4198_DAA0F02A511A.label = Book a Table
-Button_11484CF7_5749_23E5_41D2_2C3B1F2FF756.label = Book a Table
-Button_17D2A373_57D9_66FE_41D5_0C11093C8E2B.label = Book a Table
-Button_114BB2D0_574E_E63A_41C7_D71379BF3CD2.label = Book a Table
-Button_112738E3_574E_E21E_41B0_02FCE86712F5.label = Book a Table
-Button_115B758D_574E_E225_41D5_A91D5A0F5E78.label = Book a Table
-Button_17D1D373_57D9_66FE_41C5_5465E807551F.label = Call
-Button_114AB2CD_574E_E62A_41A0_C339AE223B16.label = Call
-Button_1175FCF4_5749_23FB_41C9_EDDC98764EBE.label = Call
-Button_1DB31911_5749_223A_41D2_159E8BC9635F.label = Call
-Button_115A758A_574E_E22F_41C8_61F7F3FEB9C9.label = Call
-Button_1120A8E0_574E_E21A_41CF_4C5C44E30101.label = Call
-Button_17D26373_57D9_66FE_41C7_BDA09CD8807A.label = Direction
-Button_1121B8E2_574E_E21E_41C5_577968AE6442.label = Direction
-Button_14B8FC9D_57C9_2225_41C8_4B57CA0FEFC5.label = Direction
-Button_0C329AE0_58DB_261B_41AB_0EC59C25D21F.label = Direction
-Button_114ACCF5_5749_23E5_41C0_BE65C4BCE33C.label = Direction
-Button_09CCD518_58DF_622A_4187_9C350D515242.label = Direction
-Button_0F65A5EC_58CA_EDEB_41BD_B65F55D55A06.label = Direction
-Button_0E6AAF55_58C9_3E25_41C2_542105272E33.label = Direction
-Button_114982CF_574E_E626_41CA_C5DED18BF986.label = Direction
-Button_1DB6B914_5749_223A_41BB_695EC1EDB670.label = Direction
-Button_01D87F27_58C9_3E66_41D4_CF2A1390137D.label = Direction
-Button_1159458C_574E_E22B_41D4_E670115B481A.label = Direction
-Button_380F0C6E_2573_8013_41BE_ECB46486F261.label = Districts
-Button_380F1C6E_2573_8013_418D_C6149916B3D2.label = Districts
-Button_1DB62916_5749_2226_41CC_9FCC1D4CD63F.label = Order
-Button_115EC58E_574E_E227_41CF_162B57FEF086.label = Order
-Button_114932D0_574E_E63A_41D0_D19892BDB21A.label = Order
-Button_114ABCF8_5749_23EB_41B9_B486F325CE99.label = Order
-Button_112148E4_574E_E21A_41C7_ADB6CBE89E3D.label = Order
-Button_17D2E373_57D9_66FE_41BA_100213A8C6C3.label = Order
-Button_1159A593_574E_E23D_41D2_A0649CFFDF74.label = Other Branches
-Button_17D2B373_57D9_66FE_41D1_39B2663EA9AA.label = Other Branches
-Button_1DB6C91B_5749_222E_41BC_62CB2731E19C.label = Other Branches
-Button_1158E58F_574E_E225_4158_6CA346054C34.label = Other Branches
-Button_114B22D1_574E_E63A_41C3_AC7D5924E503.label = Other Branches
-Button_1DB03917_5749_2226_41B3_2EFFD6128B9A.label = Other Branches
-Button_1124F8E5_574E_E21A_41C1_13D3021820A9.label = Other Branches
-Button_112608EA_574E_E3EE_41C0_07816AA7ADF3.label = Other Branches
-Button_114812D6_574E_E626_41D5_5A33B6D2D8A2.label = Other Branches
-Button_17D33373_57D9_66FE_41A9_341081EE3043.label = Other Branches
-Button_114B4CFD_5749_23E5_41D4_63A96C156218.label = Other Branches
-Button_11481CF9_5749_23ED_41D2_FE13C785133C.label = Other Branches
-Button_17D27373_57D9_66FE_41CB_6109EEA6128F.label = Panorama
-Button_0C4C7439_58DA_E26D_41C2_C2E4E6D6D449.label = Panorama
-Button_0A9B4BA2_58DF_261E_41AF_419A2C3BF10D.label = Panorama
-Button_0E3DC713_58C9_2E3D_41CC_3C91D00FEB81.label = Panorama
-Button_0FA7E376_58C9_26E7_41CB_81A066834053.label = Panorama
-Button_01CC6AB3_58CB_667D_41CF_087A980D4C89.label = Panorama
-Button_03290A71_15A1_7FAD_4191_5AA013FDC2F6.label = Start Tour
-Button_380F3C6E_2573_8013_41A8_C1AAA8D6587C.label = State Profile
-Button_380F4C6E_2573_8013_41AA_40ABF15D723E.label = State Profile
-Button_380CCC6E_2573_8013_41B8_3904DBE05625.label = Top Destinations
-Button_380CEC6E_2573_8013_41BD_35777D7EB034.label = Top Destinations
-Button_04E606DC_58C9_2E2A_41CF_FD7307A43405.label = Website
-Button_00436482_58CB_621E_41D5_B4315CCFCB86.label = Website
-Button_17410224_58DB_661A_41BE_25ABA5201F23.label = Website
-Button_17D23373_57D9_66FE_41BD_3BE0A408D8D9.label = Website
-Button_0A6C14BC_58C6_E26A_41CD_CF76721E8469.label = Website
-Button_0805AB90_58D9_263A_41CB_A83405F3233F.label = Website
+Button_7E65046C_5CBE_62DB_41D3_4851CE283D93.label = Start Tour
 
 ### Image
-Image_0521B382_14DF_4D6C_41AC_4CB073063625.url = skin/Image_0521B382_14DF_4D6C_41AC_4CB073063625_en.png
-Image_07A277EE_14A6_D4B4_41B0_27B011C867D0.url = skin/Image_07A277EE_14A6_D4B4_41B0_27B011C867D0_en.png
-Image_198C3CE0_14A1_D4AC_41A9_14754D6D43A7_mobile.url = skin/Image_198C3CE0_14A1_D4AC_41A9_14754D6D43A7_mobile_en.png
+Image_436D3570_5C8A_62CC_41AC_16B47654046E.url = skin/Image_436D3570_5C8A_62CC_41AC_16B47654046E_en.png
+Image_47B17E36_5C9A_1EB4_41D6_FCA46D1ACDE4.url = skin/Image_47B17E36_5C9A_1EB4_41D6_FCA46D1ACDE4_en.png
 
 ### Label
-Label_117572CB_574E_E62E_41C4_1D5F8B4B5F8E.text = Kyllang Rock
-Label_11745CF3_5749_23FD_4176_44163AFBE062.text = Laitlum
-Label_112378DF_574E_E226_41C3_066D411A2F66.text = Mawphanlur
-Label_17D1A372_57D9_66FE_4195_3C3E45BDF380.text = Mawphlang
-Label_11453588_574E_E22B_41D3_97EEB66965BE.text = Nongriat
-Label_683CEF80_57F9_5E1A_41CD_CAE8D50D0C04.text = Panorama
-Label_1DB3C910_5749_223A_41CF_D115198C3927.text = Sohra
-
-### Multiline Text
-HTMLText_11591595_574E_E225_41CC_2514AA6CFD96.html = <div style="text-align:left; color:#000; "><DIV STYLE="text-align:justify;font-size:13px;"><SPAN STYLE="display:inline-block; letter-spacing:0px; white-space:pre-line;color:#000000;font-family:Arial, Helvetica, sans-serif;"><SPAN STYLE="color:#ffffff;font-size:13px;font-family:'Satoshi Light';">Phone No: +91 1234567890</SPAN></SPAN></DIV></div>
-HTMLText_112778EC_574E_E3EA_41BC_0EBE516BA758.html = <div style="text-align:left; color:#000; "><DIV STYLE="text-align:justify;font-size:13px;"><SPAN STYLE="display:inline-block; letter-spacing:0px; white-space:pre-line;color:#000000;font-family:Arial, Helvetica, sans-serif;"><SPAN STYLE="color:#ffffff;font-size:13px;font-family:'Satoshi Light';">Phone No: +91 1234567890</SPAN></SPAN></DIV></div>
-HTMLText_1DB7C91D_5749_222A_41B9_ED5B99CFDB96.html = <div style="text-align:left; color:#000; "><DIV STYLE="text-align:justify;font-size:13px;"><SPAN STYLE="display:inline-block; letter-spacing:0px; white-space:pre-line;color:#000000;font-family:Arial, Helvetica, sans-serif;"><SPAN STYLE="color:#ffffff;font-size:13px;font-family:'Satoshi Light';">Phone No: +91 1234567890</SPAN></SPAN></DIV></div>
-HTMLText_17D23373_57D9_66FE_41C6_2EB14B86A0CC.html = <div style="text-align:left; color:#000; "><DIV STYLE="text-align:justify;font-size:13px;"><SPAN STYLE="display:inline-block; letter-spacing:0px; white-space:pre-line;color:#000000;font-family:Arial, Helvetica, sans-serif;"><SPAN STYLE="color:#ffffff;font-size:13px;font-family:'Satoshi Light';">Phone No: +91 1234567890</SPAN></SPAN></DIV></div>
-HTMLText_114942D8_574E_E62A_41B2_7F31FC26FB37.html = <div style="text-align:left; color:#000; "><DIV STYLE="text-align:justify;font-size:13px;"><SPAN STYLE="display:inline-block; letter-spacing:0px; white-space:pre-line;color:#000000;font-family:Arial, Helvetica, sans-serif;"><SPAN STYLE="color:#ffffff;font-size:13px;font-family:'Satoshi Light';">Phone No: +91 1234567890</SPAN></SPAN></DIV></div>
-HTMLText_11488CFF_5749_23E5_41D1_E23CC126B466.html = <div style="text-align:left; color:#000; "><DIV STYLE="text-align:justify;font-size:13px;"><SPAN STYLE="display:inline-block; letter-spacing:0px; white-space:pre-line;color:#000000;font-family:Arial, Helvetica, sans-serif;"><SPAN STYLE="color:#ffffff;font-size:13px;font-family:'Satoshi Light';">Phone No: +91 1234567890</SPAN></SPAN></DIV></div>
-HTMLText_1127A8EB_574E_E3EE_4193_7B597A64E168.html = <div style="text-align:left; color:#000; "><DIV STYLE="text-align:justify;font-size:13px;"><SPAN STYLE="display:inline-block; letter-spacing:0px; white-space:pre-line;color:#000000;font-family:Arial, Helvetica, sans-serif;"><SPAN STYLE="color:#ffffff;font-size:13px;font-family:'Satoshi Medium';">Address:</SPAN><SPAN STYLE="color:#ffffff;font-size:13px;font-family:'Satoshi';"> Near Nevilo Marbles, Sathanur Main Road, K K Nagar-620021</SPAN></SPAN></DIV><p STYLE="margin:0; line-height:13px;"><BR STYLE="display:inline-block; letter-spacing:0px; white-space:pre-wrap;color:#000000;font-size:12px;font-family:Arial, Helvetica, sans-serif;"/></p></div>
-HTMLText_17D1D373_57D9_66FE_41D1_7515FCCD6097.html = <div style="text-align:left; color:#000; "><DIV STYLE="text-align:justify;font-size:13px;"><SPAN STYLE="display:inline-block; letter-spacing:0px; white-space:pre-line;color:#000000;font-family:Arial, Helvetica, sans-serif;"><SPAN STYLE="color:#ffffff;font-size:13px;font-family:'Satoshi Medium';">Address:</SPAN><SPAN STYLE="color:#ffffff;font-size:13px;font-family:'Satoshi';"> Near Nevilo Marbles, Sathanur Main Road, K K Nagar-620021</SPAN></SPAN></DIV><p STYLE="margin:0; line-height:13px;"><BR STYLE="display:inline-block; letter-spacing:0px; white-space:pre-wrap;color:#000000;font-size:12px;font-family:Arial, Helvetica, sans-serif;"/></p></div>
-HTMLText_11594595_574E_E225_41CB_431A387E386C.html = <div style="text-align:left; color:#000; "><DIV STYLE="text-align:justify;font-size:13px;"><SPAN STYLE="display:inline-block; letter-spacing:0px; white-space:pre-line;color:#000000;font-family:Arial, Helvetica, sans-serif;"><SPAN STYLE="color:#ffffff;font-size:13px;font-family:'Satoshi Medium';">Address:</SPAN><SPAN STYLE="color:#ffffff;font-size:13px;font-family:'Satoshi';"> Near Nevilo Marbles, Sathanur Main Road, K K Nagar-620021</SPAN></SPAN></DIV><p STYLE="margin:0; line-height:13px;"><BR STYLE="display:inline-block; letter-spacing:0px; white-space:pre-wrap;color:#000000;font-size:12px;font-family:Arial, Helvetica, sans-serif;"/></p></div>
-HTMLText_1DB6691C_5749_222A_41D0_9EAF29DAA544.html = <div style="text-align:left; color:#000; "><DIV STYLE="text-align:justify;font-size:13px;"><SPAN STYLE="display:inline-block; letter-spacing:0px; white-space:pre-line;color:#000000;font-family:Arial, Helvetica, sans-serif;"><SPAN STYLE="color:#ffffff;font-size:13px;font-family:'Satoshi Medium';">Address:</SPAN><SPAN STYLE="color:#ffffff;font-size:13px;font-family:'Satoshi';"> Near Nevilo Marbles, Sathanur Main Road, K K Nagar-620021</SPAN></SPAN></DIV><p STYLE="margin:0; line-height:13px;"><BR STYLE="display:inline-block; letter-spacing:0px; white-space:pre-wrap;color:#000000;font-size:12px;font-family:Arial, Helvetica, sans-serif;"/></p></div>
-HTMLText_114EBCFE_5749_23E7_41BC_C3D1C317ED83.html = <div style="text-align:left; color:#000; "><DIV STYLE="text-align:justify;font-size:13px;"><SPAN STYLE="display:inline-block; letter-spacing:0px; white-space:pre-line;color:#000000;font-family:Arial, Helvetica, sans-serif;"><SPAN STYLE="color:#ffffff;font-size:13px;font-family:'Satoshi Medium';">Address:</SPAN><SPAN STYLE="color:#ffffff;font-size:13px;font-family:'Satoshi';"> Near Nevilo Marbles, Sathanur Main Road, K K Nagar-620021</SPAN></SPAN></DIV><p STYLE="margin:0; line-height:13px;"><BR STYLE="display:inline-block; letter-spacing:0px; white-space:pre-wrap;color:#000000;font-size:12px;font-family:Arial, Helvetica, sans-serif;"/></p></div>
-HTMLText_1149B2D7_574E_E626_4193_B92D12EF1903.html = <div style="text-align:left; color:#000; "><DIV STYLE="text-align:justify;font-size:13px;"><SPAN STYLE="display:inline-block; letter-spacing:0px; white-space:pre-line;color:#000000;font-family:Arial, Helvetica, sans-serif;"><SPAN STYLE="color:#ffffff;font-size:13px;font-family:'Satoshi Medium';">Address:</SPAN><SPAN STYLE="color:#ffffff;font-size:13px;font-family:'Satoshi';"> Near Nevilo Marbles, Sathanur Main Road, K K Nagar-620021</SPAN></SPAN></DIV><p STYLE="margin:0; line-height:13px;"><BR STYLE="display:inline-block; letter-spacing:0px; white-space:pre-wrap;color:#000000;font-size:12px;font-family:Arial, Helvetica, sans-serif;"/></p></div>
-HTMLText_114802D7_574E_E626_41BF_F8D368542C94.html = <div style="text-align:left; color:#000; "><DIV STYLE="text-align:left;font-size:23px;"><SPAN STYLE="display:inline-block; letter-spacing:0px; white-space:pre-wrap;color:#000000;font-family:Arial, Helvetica, sans-serif;"><SPAN STYLE="color:#88ba21;font-size:23px;font-family:'Satoshi Medium';">About Kyllang Rock, Meghalaya</SPAN></SPAN></DIV><p STYLE="margin:0; line-height:6px;"><BR STYLE="display:inline-block; letter-spacing:0px; white-space:pre-wrap;color:#000000;font-size:12px;font-family:Arial, Helvetica, sans-serif;"/></p><DIV STYLE="text-align:left;font-size:18px;"><SPAN STYLE="display:inline-block; letter-spacing:0px; white-space:pre-wrap;color:#000000;font-family:Arial, Helvetica, sans-serif;"><SPAN STYLE="color:#666666;font-size:18px;font-family:'Satoshi';">Carved by Time, Standing with Pride</SPAN></SPAN></DIV><p STYLE="margin:0; line-height:12px;"><BR STYLE="display:inline-block; letter-spacing:0px; white-space:pre-wrap;color:#000000;font-size:12px;font-family:Arial, Helvetica, sans-serif;"/></p><DIV STYLE="text-align:justify;font-size:12px;"><SPAN STYLE="display:inline-block; letter-spacing:0px; white-space:pre-line;color:#000000;font-family:Arial, Helvetica, sans-serif;"><SPAN STYLE="color:#666666;font-size:12px;font-family:'Satoshi Light';">Welcome to Kyllang Rock, one of Meghalaya’s greatest natural wonders — a majestic granite dome rising from the heart of the West Khasi Hills. More than just a rock, it’s a living legend that tells tales of strength, spirit, and ancient Khasi lore.</SPAN></SPAN></DIV><p STYLE="margin:0; line-height:12px;"><BR STYLE="display:inline-block; letter-spacing:0px; white-space:pre-wrap;color:#000000;font-size:12px;font-family:Arial, Helvetica, sans-serif;"/></p><DIV STYLE="text-align:justify;font-size:12px;"><SPAN STYLE="display:inline-block; letter-spacing:0px; white-space:pre-line;color:#000000;font-family:Arial, Helvetica, sans-serif;"><SPAN STYLE="color:#666666;font-size:12px;font-family:'Satoshi Light';">Formed over millions of years, Kyllang Rock stands as a silent guardian overlooking the valleys, wrapped in mist and mystery. Locals believe it holds healing energy, and its magnetic presence draws travelers seeking adventure, peace, and connection with nature.</SPAN></SPAN></DIV><p STYLE="margin:0; line-height:12px;"><BR STYLE="display:inline-block; letter-spacing:0px; white-space:pre-wrap;color:#000000;font-size:12px;font-family:Arial, Helvetica, sans-serif;"/></p><DIV STYLE="text-align:justify;font-size:12px;"><SPAN STYLE="display:inline-block; letter-spacing:0px; white-space:pre-line;color:#000000;font-family:Arial, Helvetica, sans-serif;"><SPAN STYLE="color:#666666;font-size:12px;font-family:'Satoshi Light';">Climb its rugged paths, feel the mountain wind on your face, and stand at the top — where the sky meets the earth, and silence feels sacred.</SPAN></SPAN></DIV></div>
-HTMLText_11492CFE_5749_23E7_41D3_A0AC857DE116.html = <div style="text-align:left; color:#000; "><DIV STYLE="text-align:left;font-size:23px;"><SPAN STYLE="display:inline-block; letter-spacing:0px; white-space:pre-wrap;color:#000000;font-family:Arial, Helvetica, sans-serif;"><SPAN STYLE="color:#88ba21;font-size:23px;font-family:'Satoshi Medium';">About Laitlum, Meghalaya</SPAN></SPAN></DIV><p STYLE="margin:0; line-height:6px;"><BR STYLE="display:inline-block; letter-spacing:0px; white-space:pre-wrap;color:#000000;font-size:12px;font-family:Arial, Helvetica, sans-serif;"/></p><DIV STYLE="text-align:left;font-size:18px;"><SPAN STYLE="display:inline-block; letter-spacing:0px; white-space:pre-wrap;color:#000000;font-family:Arial, Helvetica, sans-serif;"><SPAN STYLE="color:#666666;font-size:18px;font-family:'Satoshi';">Where the World Ends and Heaven Begins</SPAN></SPAN></DIV><p STYLE="margin:0; line-height:12px;"><BR STYLE="display:inline-block; letter-spacing:0px; white-space:pre-wrap;color:#000000;font-size:12px;font-family:Arial, Helvetica, sans-serif;"/></p><DIV STYLE="text-align:justify;font-size:12px;"><SPAN STYLE="display:inline-block; letter-spacing:0px; white-space:pre-line;color:#000000;font-family:Arial, Helvetica, sans-serif;"><SPAN STYLE="color:#666666;font-size:12px;font-family:'Satoshi Light';">Welcome to Laitlum, the breathtaking “End of Hills,” where clouds kiss the earth and silence speaks through the wind. Perched high above Shillong’s valleys, Laitlum is more than a viewpoint — it’s a feeling, a moment of awe that words can barely hold.</SPAN></SPAN></DIV><p STYLE="margin:0; line-height:12px;"><BR STYLE="display:inline-block; letter-spacing:0px; white-space:pre-wrap;color:#000000;font-size:12px;font-family:Arial, Helvetica, sans-serif;"/></p><DIV STYLE="text-align:justify;font-size:12px;"><SPAN STYLE="display:inline-block; letter-spacing:0px; white-space:pre-line;color:#000000;font-family:Arial, Helvetica, sans-serif;"><SPAN STYLE="color:#666666;font-size:12px;font-family:'Satoshi Light';">Bathed in golden light and wrapped in rolling mist, Laitlum Canyon reveals the raw, untouched beauty of Meghalaya. Every step here opens to endless horizons, whispering tales of nature’s grandeur and peace.</SPAN></SPAN></DIV><p STYLE="margin:0; line-height:12px;"><BR STYLE="display:inline-block; letter-spacing:0px; white-space:pre-wrap;color:#000000;font-size:12px;font-family:Arial, Helvetica, sans-serif;"/></p><DIV STYLE="text-align:justify;font-size:12px;"><SPAN STYLE="display:inline-block; letter-spacing:0px; white-space:pre-line;color:#000000;font-family:Arial, Helvetica, sans-serif;"><SPAN STYLE="color:#666666;font-size:12px;font-family:'Satoshi Light';">Come, stand at the edge of the world, breathe in the clouds, and feel your spirit rise with the hills.</SPAN></SPAN></DIV></div>
-HTMLText_1125A8EB_574E_E3EE_41D5_1C7DF4024AC6.html = <div style="text-align:left; color:#000; "><DIV STYLE="text-align:left;font-size:23px;"><SPAN STYLE="display:inline-block; letter-spacing:0px; white-space:pre-wrap;color:#000000;font-family:Arial, Helvetica, sans-serif;"><SPAN STYLE="color:#88ba21;font-size:23px;font-family:'Satoshi Medium';">About Mawphanlur, Meghalaya</SPAN></SPAN></DIV><p STYLE="margin:0; line-height:6px;"><BR STYLE="display:inline-block; letter-spacing:0px; white-space:pre-wrap;color:#000000;font-size:12px;font-family:Arial, Helvetica, sans-serif;"/></p><DIV STYLE="text-align:left;font-size:18px;"><SPAN STYLE="display:inline-block; letter-spacing:0px; white-space:pre-wrap;color:#000000;font-family:Arial, Helvetica, sans-serif;"><SPAN STYLE="color:#666666;font-size:18px;font-family:'Satoshi';">Framed by Hills, Blessed by Nature</SPAN></SPAN></DIV><p STYLE="margin:0; line-height:12px;"><BR STYLE="display:inline-block; letter-spacing:0px; white-space:pre-wrap;color:#000000;font-size:12px;font-family:Arial, Helvetica, sans-serif;"/></p><DIV STYLE="text-align:justify;font-size:12px;"><SPAN STYLE="display:inline-block; letter-spacing:0px; white-space:pre-line;color:#000000;font-family:Arial, Helvetica, sans-serif;"><SPAN STYLE="color:#666666;font-size:12px;font-family:'Satoshi Light';">Welcome to Mawphanlur, a hidden gem in the highlands of Meghalaya — where every lake mirrors the sky, and every sunrise feels like a poem. Often called the Land of Seven Lakes, Mawphanlur is more than just a village — it’s an experience of peace, purity, and breathtaking beauty.</SPAN></SPAN></DIV><p STYLE="margin:0; line-height:12px;"><BR STYLE="display:inline-block; letter-spacing:0px; white-space:pre-wrap;color:#000000;font-size:12px;font-family:Arial, Helvetica, sans-serif;"/></p><DIV STYLE="text-align:justify;font-size:12px;"><SPAN STYLE="display:inline-block; letter-spacing:0px; white-space:pre-line;color:#000000;font-family:Arial, Helvetica, sans-serif;"><SPAN STYLE="color:#666666;font-size:12px;font-family:'Satoshi Light';">Founded in the heart of nature’s paradise, Mawphanlur offers travelers a place to pause, breathe, and reconnect. Its rolling meadows, crystal-clear waters, and cool mountain air create a sense of calm that words can barely describe.</SPAN></SPAN></DIV><p STYLE="margin:0; line-height:12px;"><BR STYLE="display:inline-block; letter-spacing:0px; white-space:pre-wrap;color:#000000;font-size:12px;font-family:Arial, Helvetica, sans-serif;"/></p><DIV STYLE="text-align:justify;font-size:12px;"><SPAN STYLE="display:inline-block; letter-spacing:0px; white-space:pre-line;color:#000000;font-family:Arial, Helvetica, sans-serif;"><SPAN STYLE="color:#666666;font-size:12px;font-family:'Satoshi Light';">Here, time slows down, hearts open up, and every visitor leaves with a piece of the hills in their soul.</SPAN></SPAN></DIV></div>
-HTMLText_17D1E372_57D9_66FE_41D5_82CD15678E18.html = <div style="text-align:left; color:#000; "><DIV STYLE="text-align:left;font-size:23px;"><SPAN STYLE="display:inline-block; letter-spacing:0px; white-space:pre-wrap;color:#000000;font-family:Arial, Helvetica, sans-serif;"><SPAN STYLE="color:#88ba21;font-size:23px;font-family:'Satoshi Medium';">About Mawphlang, Meghalaya</SPAN></SPAN></DIV><p STYLE="margin:0; line-height:6px;"><BR STYLE="display:inline-block; letter-spacing:0px; white-space:pre-wrap;color:#000000;font-size:12px;font-family:Arial, Helvetica, sans-serif;"/></p><DIV STYLE="text-align:left;font-size:18px;"><SPAN STYLE="display:inline-block; letter-spacing:0px; white-space:pre-wrap;color:#000000;font-family:Arial, Helvetica, sans-serif;"><SPAN STYLE="color:#666666;font-size:18px;font-family:'Satoshi';">Nature’s Harmony, Preserved with Pride</SPAN></SPAN></DIV><p STYLE="margin:0; line-height:12px;"><BR STYLE="display:inline-block; letter-spacing:0px; white-space:pre-wrap;color:#000000;font-size:12px;font-family:Arial, Helvetica, sans-serif;"/></p><DIV STYLE="text-align:justify;font-size:12px;"><SPAN STYLE="display:inline-block; letter-spacing:0px; white-space:pre-line;color:#000000;font-family:Arial, Helvetica, sans-serif;"><SPAN STYLE="color:#666666;font-size:12px;font-family:'Satoshi Light';">Welcome to Mawphlang, a place where every breeze carries a story — of nature, culture, and timeless beauty. Known as the “Sacred Grove of Meghalaya,” Mawphlang is more than just a destination – it’s an experience. Rooted in ancient traditions and surrounded by lush green hills, this village stands as a living symbol of harmony between people and nature.</SPAN></SPAN></DIV><p STYLE="margin:0; line-height:12px;"><BR STYLE="display:inline-block; letter-spacing:0px; white-space:pre-wrap;color:#000000;font-size:12px;font-family:Arial, Helvetica, sans-serif;"/></p><DIV STYLE="text-align:justify;font-size:12px;"><SPAN STYLE="display:inline-block; letter-spacing:0px; white-space:pre-line;color:#000000;font-family:Arial, Helvetica, sans-serif;"><SPAN STYLE="color:#666666;font-size:12px;font-family:'Satoshi Light';">Founded on the spirit of community and respect for the earth, Mawphlang welcomes everyone who wishes to explore the heart of Khasi heritage and the soul of Meghalaya. Here, every path leads to discovery, and every smile tells a tale of warmth.</SPAN></SPAN></DIV><p STYLE="margin:0; line-height:12px;"><BR STYLE="display:inline-block; letter-spacing:0px; white-space:pre-wrap;color:#000000;font-size:12px;font-family:Arial, Helvetica, sans-serif;"/></p><DIV STYLE="text-align:justify;font-size:12px;"><SPAN STYLE="display:inline-block; letter-spacing:0px; white-space:pre-line;color:#000000;font-family:Arial, Helvetica, sans-serif;"><SPAN STYLE="color:#666666;font-size:12px;font-family:'Satoshi Light';">Come, breathe in the purity of the forest, feel the rhythm of the rain, and let Mawphlang remind you what it means to live in balance with nature.</SPAN></SPAN></DIV></div>
-HTMLText_1159D594_574E_E23B_41D0_DEC0AD0D932A.html = <div style="text-align:left; color:#000; "><DIV STYLE="text-align:left;font-size:23px;"><SPAN STYLE="display:inline-block; letter-spacing:0px; white-space:pre-wrap;color:#000000;font-family:Arial, Helvetica, sans-serif;"><SPAN STYLE="color:#88ba21;font-size:23px;font-family:'Satoshi Medium';">About Nongriat, Meghalaya</SPAN></SPAN></DIV><p STYLE="margin:0; line-height:6px;"><BR STYLE="display:inline-block; letter-spacing:0px; white-space:pre-wrap;color:#000000;font-size:12px;font-family:Arial, Helvetica, sans-serif;"/></p><DIV STYLE="text-align:left;font-size:18px;"><SPAN STYLE="display:inline-block; letter-spacing:0px; white-space:pre-wrap;color:#000000;font-family:Arial, Helvetica, sans-serif;"><SPAN STYLE="color:#666666;font-size:18px;font-family:'Satoshi';">Where Roots Unite, and Nature Breathes</SPAN></SPAN></DIV><p STYLE="margin:0; line-height:12px;"><BR STYLE="display:inline-block; letter-spacing:0px; white-space:pre-wrap;color:#000000;font-size:12px;font-family:Arial, Helvetica, sans-serif;"/></p><DIV STYLE="text-align:justify;font-size:12px;"><SPAN STYLE="display:inline-block; letter-spacing:0px; white-space:pre-line;color:#000000;font-family:Arial, Helvetica, sans-serif;"><SPAN STYLE="color:#666666;font-size:12px;font-family:'Satoshi Light';">Welcome to Nongriat, a village woven from nature’s own hands — where ancient roots form bridges, and waterfalls sing to the forest. Hidden deep in the valleys of Meghalaya, Nongriat is more than just a destination — it’s a journey through living heritage and breathtaking beauty.</SPAN></SPAN></DIV><p STYLE="margin:0; line-height:12px;"><BR STYLE="display:inline-block; letter-spacing:0px; white-space:pre-wrap;color:#000000;font-size:12px;font-family:Arial, Helvetica, sans-serif;"/></p><DIV STYLE="text-align:justify;font-size:12px;"><SPAN STYLE="display:inline-block; letter-spacing:0px; white-space:pre-line;color:#000000;font-family:Arial, Helvetica, sans-serif;"><SPAN STYLE="color:#666666;font-size:12px;font-family:'Satoshi Light';">Founded on the strength of community and respect for nature, Nongriat is home to the world-famous Living Root Bridges, symbols of patience, balance, and harmony. Every step here tells a story — of resilience, tradition, and the timeless bond between people and the land.</SPAN></SPAN></DIV><p STYLE="margin:0; line-height:12px;"><BR STYLE="display:inline-block; letter-spacing:0px; white-space:pre-wrap;color:#000000;font-size:12px;font-family:Arial, Helvetica, sans-serif;"/></p><DIV STYLE="text-align:justify;font-size:12px;"><SPAN STYLE="display:inline-block; letter-spacing:0px; white-space:pre-line;color:#000000;font-family:Arial, Helvetica, sans-serif;"><SPAN STYLE="color:#666666;font-size:12px;font-family:'Satoshi Light';">Come, walk through emerald trails, listen to the whisper of the streams, and discover a world where nature and humanity grow together.</SPAN></SPAN></DIV></div>
-HTMLText_1DB6E91C_5749_222A_41C1_0172B98EFF4A.html = <div style="text-align:left; color:#000; "><DIV STYLE="text-align:left;font-size:23px;"><SPAN STYLE="display:inline-block; letter-spacing:0px; white-space:pre-wrap;color:#000000;font-family:Arial, Helvetica, sans-serif;"><SPAN STYLE="color:#88ba21;font-size:23px;font-family:'Satoshi Medium';">About Sohra, Meghalaya</SPAN></SPAN></DIV><p STYLE="margin:0; line-height:6px;"><BR STYLE="display:inline-block; letter-spacing:0px; white-space:pre-wrap;color:#000000;font-size:12px;font-family:Arial, Helvetica, sans-serif;"/></p><DIV STYLE="text-align:left;font-size:18px;"><SPAN STYLE="display:inline-block; letter-spacing:0px; white-space:pre-wrap;color:#000000;font-family:Arial, Helvetica, sans-serif;"><SPAN STYLE="color:#666666;font-size:18px;font-family:'Satoshi';">Where the Rain Writes Stories</SPAN></SPAN></DIV><p STYLE="margin:0; line-height:12px;"><BR STYLE="display:inline-block; letter-spacing:0px; white-space:pre-wrap;color:#000000;font-size:12px;font-family:Arial, Helvetica, sans-serif;"/></p><DIV STYLE="text-align:justify;font-size:12px;"><SPAN STYLE="display:inline-block; letter-spacing:0px; white-space:pre-line;color:#000000;font-family:Arial, Helvetica, sans-serif;"><SPAN STYLE="color:#666666;font-size:12px;font-family:'Satoshi Light';">Welcome to Sohra, known to the world as Cherrapunji — a land where rain is not just weather, but a way of life. Perched on the misty cliffs of Meghalaya, Sohra is more than a destination — it’s an experience shaped by clouds, waterfalls, and timeless Khasi traditions.</SPAN></SPAN></DIV><p STYLE="margin:0; line-height:12px;"><BR STYLE="display:inline-block; letter-spacing:0px; white-space:pre-wrap;color:#000000;font-size:12px;font-family:Arial, Helvetica, sans-serif;"/></p><DIV STYLE="text-align:justify;font-size:12px;"><SPAN STYLE="display:inline-block; letter-spacing:0px; white-space:pre-line;color:#000000;font-family:Arial, Helvetica, sans-serif;"><SPAN STYLE="color:#666666;font-size:12px;font-family:'Satoshi Light';">Once the wettest place on Earth, Sohra celebrates the rhythm of nature in every drop that falls. From the thunderous Nohkalikai Falls to the living root bridges that breathe with the forest, every corner of Sohra whispers the poetry of the monsoon.</SPAN></SPAN></DIV><p STYLE="margin:0; line-height:12px;"><BR STYLE="display:inline-block; letter-spacing:0px; white-space:pre-wrap;color:#000000;font-size:12px;font-family:Arial, Helvetica, sans-serif;"/></p><DIV STYLE="text-align:justify;font-size:12px;"><SPAN STYLE="display:inline-block; letter-spacing:0px; white-space:pre-line;color:#000000;font-family:Arial, Helvetica, sans-serif;"><SPAN STYLE="color:#666666;font-size:12px;font-family:'Satoshi Light';">Come, walk through its rain-soaked trails, feel the earth come alive beneath your feet, and let Sohra remind you of the beauty in every storm.</SPAN></SPAN></DIV></div>
-HTMLText_3789C87B_58D9_22EE_41BB_D2B18F96B8EE.html = <div style="text-align:left; color:#000; "><DIV STYLE="text-shadow:0px 0px 10px rgba(0,0,0,1);line-height:130%;text-align:center;font-size:35px;"><SPAN STYLE="display:inline-block; letter-spacing:0px; white-space:pre-wrap;color:#000000;font-family:Arial, Helvetica, sans-serif;"><SPAN STYLE="color:#ffffff;font-size:35px;font-family:'Satoshi Medium';">{{title}}</SPAN></SPAN></DIV></div>
-
-### Tooltip
-Button_380F1C6E_2573_8013_418D_C6149916B3D2.toolTip = Click to View Districts Profile
-Button_380F0C6E_2573_8013_41BE_ECB46486F261.toolTip = Click to View Districts Profile
-Button_380F3C6E_2573_8013_41A8_C1AAA8D6587C.toolTip = Click to View State Profile
-Button_380F4C6E_2573_8013_41AA_40ABF15D723E.toolTip = Click to View State Profile
-Button_380CCC6E_2573_8013_41B8_3904DBE05625.toolTip = Click to View Top Destinations
-Button_380CEC6E_2573_8013_41BD_35777D7EB034.toolTip = Click to View Top Destinations
-Button_361FE8C0_594B_621A_41C9_6093ABECAA88.toolTip = Photo Gallery
-Button_30F0005A_5949_622F_41B8_49F63202389E.toolTip = Required Attires
-Button_173E1EA6_58DA_DE66_41D0_9D645BE6C5BE.toolTip = Social Media
-Button_683C8F80_57F9_5E1A_41CD_A28CC0B385F4.toolTip = Social Media
-Button_0BA30293_58CF_663D_41B0_F7070531FCC9.toolTip = Social Media
-Button_17D2E374_57D9_66FA_41C5_CDD4DF0B3783.toolTip = Social Media
-Button_2950431C_5949_262A_41D0_532DBDC4E058.toolTip = Social Media
-Button_0C7162D9_58D9_E62D_41AB_EA957B1832D2.toolTip = Social Media
-Button_0DA39035_58D9_627A_41C1_B50F619AFC13.toolTip = Social Media
-Button_00083C2E_58CB_6267_41D1_1157E3A6CF91.toolTip = Social Media
-Button_3036687E_5949_22E6_41D4_B167CA74CBBA.toolTip = Social Media
-Button_302DD5AB_5949_226E_419D_FF70ECED66A7.toolTip = Social Media
-Button_122A155A_58C7_222F_41B6_E01040BD2999.toolTip = Social Media
-Button_1018797F_57D9_62E5_41AE_434432C6BEAF.toolTip = Social Media
-Button_3035DE26_5949_3E66_41C8_F58E3717EB30.toolTip = Social Media
-Button_30348B59_5949_262A_41D2_BD1DD01AF5FE.toolTip = Social Media
-Button_3038946A_594F_E2EE_41CD_175C834A292F.toolTip = Tour Guide
-Button_3F794719_594F_EE2A_41B1_F08E7156FB3D.toolTip = Tour Maker
-Button_3F7E39D0_594F_E23A_41C7_BCA1BD451B08.toolTip = Weather
+Label_4160664E_5C8F_EED7_41D6_75E246D80E99.text = Meghalaya – Where Clouds Touch the Earth
 
 ## Tour
 
 ### Description
 
 ### Title
-tour.name = Meghalaya Tourism
+tour.name = Welcome to Meghalaya Tourism

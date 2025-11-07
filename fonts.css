@@ -1,24 +1,12 @@
 @font-face {
-   font-family: "Satoshi";
-   src: url("fonts/Satoshi Regular.woff") format("woff"), url("fonts/Satoshi Regular.eot") format("embedded-opentype"), url("fonts/Satoshi Regular.otf") format("opentype");
+   font-family: "Alpha Monday";
+   src: url("fonts/Alpha Monday.woff") format("woff"), url("fonts/Alpha Monday.eot") format("embedded-opentype"), url("fonts/Alpha Monday.otf") format("opentype");
    font-weight: normal;
    font-style: normal;
 }
 @font-face {
    font-family: "Satoshi Medium";
    src: url("fonts/Satoshi Medium.woff") format("woff"), url("fonts/Satoshi Medium.eot") format("embedded-opentype"), url("fonts/Satoshi Medium.otf") format("opentype");
-   font-weight: normal;
-   font-style: normal;
-}
-@font-face {
-   font-family: "Signature";
-   src: url("fonts/Signature Regular.ttf") format("truetype");
-   font-weight: normal;
-   font-style: normal;
-}
-@font-face {
-   font-family: "Satoshi Light";
-   src: url("fonts/Satoshi Light.woff") format("woff"), url("fonts/Satoshi Light.eot") format("embedded-opentype"), url("fonts/Satoshi Light.otf") format("opentype");
    font-weight: normal;
    font-style: normal;
 }
